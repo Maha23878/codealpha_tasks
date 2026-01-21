@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery | CodeAlpha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Image Gallery</h1>
+<p>Explore beautiful images with filters and effects</p>
+
+<!-- Filters -->
+<div class="filters">
+    <button class="active" onclick="filterSelection('all')">All</button>
+    <button onclick="filterSelection('nature')">Nature</button>
+    <button onclick="filterSelection('city')">City</button>
+    <button onclick="filterSelection('portrait')">Portrait</button>
+</div>
+
+<!-- Gallery -->
+<div class="gallery" id="gallery">
+    <img src="images/nature1.jpg" data-category="nature" onclick="openLightbox(this)">
+    <img src="images/nature2.jpg" data-category="nature" onclick="openLightbox(this)">
+    <img src="images/city1.jpg" data-category="city" onclick="openLightbox(this)">
+    <img src="images/city2.jpg" data-category="city" onclick="openLightbox(this)">
+    <img src="images/portrait1.jpg" data-category="portrait" onclick="openLightbox(this)">
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <img id="lightbox-img">
+    <button class="prev" onclick="changeImage(-1)">❮</button>
+    <button class="next" onclick="changeImage(1)">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
